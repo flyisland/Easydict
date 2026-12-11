@@ -1,0 +1,67 @@
+docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md
+  h_dc0184707b8add 1-70
+EasydictTests/Service/MDictReaderTests.swift
+  h_dc0184707b8add 292-337,439-484
+docs/histories/2026-12/2026-12-03-mdict-resource-budget.md
+  h_dc0184707b8add 3
+docs/histories/2026-12/2026-12-03-mdict-compact-stylesheet.md
+  h_dc0184707b8add 1,3,5,11,24,42,51,65
+Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift
+  h_dc0184707b8add 28-49,250-259,470-499,501-502,522-529,536-537,569-575,577-585,591-593,598
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "5db1ae1ebd89aee8bc3dfe3b948fac8dff092a71",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  },
+  "changes": [
+    {
+      "new_path": "docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md",
+      "additions": {
+        "human": 70
+      }
+    },
+    {
+      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
+      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
+      "additions": {
+        "human": 94
+      },
+      "deletions": {
+        "human": 24
+      }
+    },
+    {
+      "old_path": "EasydictTests/Service/MDictReaderTests.swift",
+      "new_path": "EasydictTests/Service/MDictReaderTests.swift",
+      "additions": {
+        "human": 92
+      }
+    },
+    {
+      "old_path": "docs/histories/2026-12/2026-12-03-mdict-compact-stylesheet.md",
+      "new_path": "docs/histories/2026-12/2026-12-03-mdict-compact-stylesheet.md",
+      "additions": {
+        "human": 8
+      },
+      "deletions": {
+        "human": 10
+      }
+    },
+    {
+      "old_path": "docs/histories/2026-12/2026-12-03-mdict-resource-budget.md",
+      "new_path": "docs/histories/2026-12/2026-12-03-mdict-resource-budget.md",
+      "additions": {
+        "human": 1
+      },
+      "deletions": {
+        "human": 1
+      }
+    }
+  ]
+}

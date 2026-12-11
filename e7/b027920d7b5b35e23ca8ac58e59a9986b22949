@@ -1,0 +1,42 @@
+Easydict/Swift/Service/Dictionary/MDict/MDictService.swift
+  h_dc0184707b8add 141-149
+docs/exec-plans/completed/2026-12/2026-12-03-mdict-body-font-size.md
+  h_dc0184707b8add 1-103
+docs/histories/2026-12/2026-12-03-mdict-body-font-size.md
+  h_dc0184707b8add 1-85
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "e7b027920d7b5b35e23ca8ac58e59a9986b22949",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  },
+  "changes": [
+    {
+      "new_path": "docs/exec-plans/completed/2026-12/2026-12-03-mdict-body-font-size.md",
+      "additions": {
+        "human": 103
+      }
+    },
+    {
+      "new_path": "docs/histories/2026-12/2026-12-03-mdict-body-font-size.md",
+      "additions": {
+        "human": 85
+      }
+    },
+    {
+      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictService.swift",
+      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictService.swift",
+      "additions": {
+        "human": 9
+      },
+      "deletions": {
+        "human": 1
+      }
+    }
+  ]
+}

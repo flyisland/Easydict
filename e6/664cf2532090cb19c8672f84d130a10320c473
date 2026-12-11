@@ -1,0 +1,26 @@
+Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift
+  h_dc0184707b8add 48-50,134-135,568,586-626
+Easydict/Swift/Service/Dictionary/MDict/MDictReader/MDictHeaderParser.swift
+  h_dc0184707b8add 40-46,76-78,82-128
+Easydict/Swift/Service/Dictionary/MDict/MDictReader/MDictMetadataCache.swift
+  h_dc0184707b8add 90-93
+Easydict/Swift/Service/Dictionary/MDict/MDictReader/MDictReader.swift
+  h_dc0184707b8add 57-59,68-69,82-86,99-100,111-115,132-133,137-146
+EasydictTests/Service/MDictReaderTests.swift
+  h_dc0184707b8add 36-73,136-194,364-378,512-522,527
+docs/exec-plans/completed/2026-12/2026-12-03-mdict-compact-stylesheet.md
+  h_dc0184707b8add 1-115
+docs/histories/2026-12/2026-12-03-mdict-compact-stylesheet.md
+  h_dc0184707b8add 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "e6664cf2532090cb19c8672f84d130a10320c473",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  }
+}

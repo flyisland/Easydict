@@ -1,0 +1,42 @@
+Easydict/Swift/Service/Dictionary/MDict/MDictService.swift
+  h_dc0184707b8add 110-126,134-143,152,154-155,157,161,163,165,168,170-171,174,178,183-187,189,195-198,202-204,214-216,219-233,239,243-245,250-252
+docs/exec-plans/completed/2026-12/2026-12-03-mdict-shell-style-isolation.md
+  h_dc0184707b8add 1-112
+docs/histories/2026-12/2026-12-03-mdict-shell-style-isolation.md
+  h_dc0184707b8add 1-83
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "19faeb09a1c8159f3edddde44980cac2890b81c9",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  },
+  "changes": [
+    {
+      "new_path": "docs/exec-plans/completed/2026-12/2026-12-03-mdict-shell-style-isolation.md",
+      "additions": {
+        "human": 112
+      }
+    },
+    {
+      "new_path": "docs/histories/2026-12/2026-12-03-mdict-shell-style-isolation.md",
+      "additions": {
+        "human": 83
+      }
+    },
+    {
+      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictService.swift",
+      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictService.swift",
+      "additions": {
+        "human": 77
+      },
+      "deletions": {
+        "human": 43
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift
+  h_dc0184707b8add 150-152,354-393,401,426-431,449
+EasydictTests/Service/MDictReaderTests.swift
+  h_dc0184707b8add 96-188,297-378
+docs/exec-plans/completed/2026-12/2026-12-03-mdict-sidecar-resources.md
+  h_dc0184707b8add 1-156
+docs/histories/2026-12/2026-12-03-mdict-sidecar-resources.md
+  h_dc0184707b8add 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "67c8834d5e56f5d3954725faccf5b703a7b53ef3",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  }
+}
