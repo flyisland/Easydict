@@ -45,13 +45,13 @@ docs/user-docs/en/How-to-use-MDict-in-Easydict.md
       },
       "human_author": "flyisland <island.chen@outlook.com>",
       "custom_attributes": {
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":6,\"state\":\"available\",\"buckets\":[[1797084000,194415,22003,7719552,0],[1797087600,406803,57699,19380224,0],[1797091200,3908,3016,834944,0],[1797120000,212895,212,0,0]]}",
         "tlab.session_started_at": "2026-12-12T14:37:47Z",
-        "tlab.token_usage.output_tokens": "82930",
         "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":5,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"3a43634522fe17f33212b9037ed7c87633c2c87fc780b7ff9bc46a66a447246c\",\"start_ms\":1797086267187,\"end_ms\":1797086997135,\"method\":\"native_interval\"},{\"source_key\":\"c4ae892275db198ec397fc40336886e8702b14b5a6a89511a735415157f6f8cb\",\"start_ms\":1797087731018,\"end_ms\":1797089362280,\"method\":\"native_interval\"},{\"source_key\":\"f1c6f3f28c5c0417e65af4d07c8ef40f647aa709789f2c7e08fec19a7454547f\",\"start_ms\":1797090185731,\"end_ms\":1797091281713,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"ab19ab28bbef0329291b16e029898f516ac760680245baeffbe3b9069449e7ff\",\"reason\":\"missing_boundary\",\"start_ms\":1797121917850}]}",
-        "tlab.token_usage.cache_read_tokens": "27934720",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":7,\"state\":\"available\",\"buckets\":[[1797084000,194415,22003,7719552,0],[1797087600,406803,57699,19380224,0],[1797091200,3908,3016,834944,0],[1797120000,216713,488,212992,0]]}",
+        "tlab.token_usage.cache_read_tokens": "28147712",
         "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage.input_tokens": "818021"
+        "tlab.token_usage.input_tokens": "821839",
+        "tlab.token_usage.output_tokens": "83206"
       }
     }
   },
