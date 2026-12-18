@@ -22,13 +22,13 @@ Easydict/Swift/Service/Dictionary/MDict/MDictResources.swift
       },
       "human_author": "flyisland <island.chen@outlook.com>",
       "custom_attributes": {
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":2,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,66291,6346,1651220,0]]}",
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":5,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"02920b53282b9b0f5f24e9c1dc7b438571badd114dc7cd1377eb68f29f1a8547\",\"start_ms\":1797337791919,\"end_ms\":1797337820443,\"method\":\"native_interval\"},{\"source_key\":\"a4e48cad572878017b460c656ebe880ebea853a1a780350d8ce8286c4b19246e\",\"start_ms\":1797386527061,\"end_ms\":1797386565687,\"method\":\"native_interval\"},{\"source_key\":\"1e65902d3ac0d8af9891ae6422e54979624ed264d61cf9930a2b48520a9a78fa\",\"start_ms\":1797502211892,\"end_ms\":1797502231725,\"method\":\"native_interval\"},{\"source_key\":\"4ae26bcbe3cae9a1d6efec430382f9ee5b93c10c952ae61d6a3820f182c366af\",\"start_ms\":1797584918982,\"end_ms\":1797584945083,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"42ff7c0daffae0bbbad4f120040a9cdbad5bcafe88483b450b61497c454767a9\",\"reason\":\"missing_boundary\",\"start_ms\":1797584983730}]}",
-        "tlab.session_started_at": "2026-12-15T12:29:51Z",
-        "tlab.token_usage.cache_creation_tokens": "0",
         "tlab.token_usage.cache_read_tokens": "1831986",
+        "tlab.token_usage.output_tokens": "8539",
         "tlab.token_usage.input_tokens": "139072",
-        "tlab.token_usage.output_tokens": "8539"
+        "tlab.session_started_at": "2026-12-15T12:29:51Z",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":2,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,66291,6346,1651220,0]]}",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":6,\"state\":\"available\",\"runtime\":[{\"source_key\":\"02920b53282b9b0f5f24e9c1dc7b438571badd114dc7cd1377eb68f29f1a8547\",\"start_ms\":1797337791919,\"end_ms\":1797337820443,\"method\":\"native_interval\"},{\"source_key\":\"a4e48cad572878017b460c656ebe880ebea853a1a780350d8ce8286c4b19246e\",\"start_ms\":1797386527061,\"end_ms\":1797386565687,\"method\":\"native_interval\"},{\"source_key\":\"1e65902d3ac0d8af9891ae6422e54979624ed264d61cf9930a2b48520a9a78fa\",\"start_ms\":1797502211892,\"end_ms\":1797502231725,\"method\":\"native_interval\"},{\"source_key\":\"4ae26bcbe3cae9a1d6efec430382f9ee5b93c10c952ae61d6a3820f182c366af\",\"start_ms\":1797584918982,\"end_ms\":1797584945083,\"method\":\"native_interval\"},{\"source_key\":\"42ff7c0daffae0bbbad4f120040a9cdbad5bcafe88483b450b61497c454767a9\",\"start_ms\":1797584983730,\"end_ms\":1797585270993,\"method\":\"native_interval\"}]}",
+        "tlab.token_usage.cache_creation_tokens": "0"
       }
     }
   },
