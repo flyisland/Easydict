@@ -1,0 +1,89 @@
+Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift
+  s_b25e43a0f9ce1a::t_87ff88f8acde9b 255-256
+  s_b25e43a0f9ce1a::t_3562bdf28b0a7e 265-266,405-406,425
+  s_b25e43a0f9ce1a::t_04756dbb153433 257-262,402-404,407-424
+EasydictTests/Service/MDictReaderTests.swift
+  s_b25e43a0f9ce1a::t_baaf0e24d32352 546-548,553-583
+  s_b25e43a0f9ce1a::t_87ff88f8acde9b 549-552
+Easydict/Swift/Service/Dictionary/MDict/MDictResources.swift
+  s_b25e43a0f9ce1a::t_86460c6008af38 124-125,132,142,295-299
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "f210fbe49942223f7470e1e1f8b5a5179886998f",
+  "prompts": {},
+  "sessions": {
+    "s_b25e43a0f9ce1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279ae-3c46-7e32-820a-43a7c8fadaf1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "flyisland <island.chen@outlook.com>",
+      "custom_attributes": {
+        "tlab.token_usage.output_tokens": "8086",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":5,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"02920b53282b9b0f5f24e9c1dc7b438571badd114dc7cd1377eb68f29f1a8547\",\"start_ms\":1797337791919,\"end_ms\":1797337820443,\"method\":\"native_interval\"},{\"source_key\":\"a4e48cad572878017b460c656ebe880ebea853a1a780350d8ce8286c4b19246e\",\"start_ms\":1797386527061,\"end_ms\":1797386565687,\"method\":\"native_interval\"},{\"source_key\":\"1e65902d3ac0d8af9891ae6422e54979624ed264d61cf9930a2b48520a9a78fa\",\"start_ms\":1797502211892,\"end_ms\":1797502231725,\"method\":\"native_interval\"},{\"source_key\":\"4ae26bcbe3cae9a1d6efec430382f9ee5b93c10c952ae61d6a3820f182c366af\",\"start_ms\":1797584918982,\"end_ms\":1797584945083,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"42ff7c0daffae0bbbad4f120040a9cdbad5bcafe88483b450b61497c454767a9\",\"reason\":\"missing_boundary\",\"start_ms\":1797584983730}]}",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.session_started_at": "2026-12-15T12:29:51Z",
+        "tlab.token_usage.cache_read_tokens": "1766369",
+        "tlab.token_usage.input_tokens": "138575",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":1,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,65794,5893,1585603,0]]}"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
+      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 34
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 11
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictResources.swift",
+      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictResources.swift",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 9
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 11
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "EasydictTests/Service/MDictReaderTests.swift",
+      "new_path": "EasydictTests/Service/MDictReaderTests.swift",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 38
+          }
+        ]
+      }
+    }
+  ]
+}
