@@ -17,13 +17,13 @@ EasydictTests/Service/MDictReaderTests.swift
       },
       "human_author": "flyisland <island.chen@outlook.com>",
       "custom_attributes": {
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":19,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}",
-        "tlab.token_usage.input_tokens": "465127",
+        "tlab.token_usage.output_tokens": "39624",
         "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":180,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,69434,7774,2055159,0],[1797692400,87281,4124,1357577,0],[1797696000,14588,4369,2651851,0],[1798250400,168773,13235,10120962,0],[1798254000,52270,7866,10378866,0]]}",
-        "tlab.token_usage.cache_read_tokens": "26745181",
+        "tlab.token_usage.input_tokens": "465281",
         "tlab.session_started_at": "2026-12-15T12:29:51Z",
-        "tlab.token_usage.output_tokens": "39561"
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":181,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,69434,7774,2055159,0],[1797692400,87281,4124,1357577,0],[1797696000,14588,4369,2651851,0],[1798250400,168773,13235,10120962,0],[1798254000,52424,7929,10600154,0]]}",
+        "tlab.token_usage.cache_read_tokens": "26966469",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":19,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}"
       }
     }
   },
