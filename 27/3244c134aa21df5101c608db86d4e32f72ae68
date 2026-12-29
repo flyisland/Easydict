@@ -1,0 +1,134 @@
+Easydict/Service/Dictionary/MDict/MDictReader/mdict-reader-overview.md
+  s_0e16f78abaa677::t_890c90f312dd11 3,9,13-18
+docs/design-docs/app-path-management.md
+  s_0e16f78abaa677::t_eb74b973190505 5,34,36,46,52,95-96,98-99
+docs/design-docs/ui-design.md
+  s_0e16f78abaa677::t_824654163165ec 5,7-8,14-16,21,42-45,48,50-53
+docs/histories/2026-09/2026-09-05-reverse-translation-auto-direction.md
+  s_0e16f78abaa677::t_07fff25c5b7086 1,3-5,7,9,11,13-16,18,20
+docs/histories/2026-09/2026-09-08-macpaw-openai-semantic-port.md
+  s_0e16f78abaa677::t_7c17abb36ee7c1 1,3-4,6,8,10,12-13,15,17-18
+docs/histories/2026-09/2026-09-25-codeql-swiftpm-manifest-sandbox.md
+  s_0e16f78abaa677::t_86c9d79039c9c7 1,3-4,6,8,10,12-15,19-20
+docs/histories/2026-09/2026-09-26-fix-copilot-auth-and-icon.md
+  s_0e16f78abaa677::t_cd9bdf1cd8512e 1,3-7,9,11,13,15-18,22
+docs/histories/2026-10/2026-10-11-apple-dictionary-font-resources.md
+  s_0e16f78abaa677::t_758cfab3c44153 1,3-7,9,11,13,15-17,21-22
+docs/histories/2026-10/2026-10-11-dictionary-click-gestures.md
+  s_0e16f78abaa677::t_98d3d910b55dd1 1,3-5,7,9,11,13-14,18
+docs/histories/2026-10/2026-10-27-result-text-direction.md
+  s_0e16f78abaa677::t_d9412aadc0dd1d 1,3-6,8,10,12,14-16,20
+docs/histories/2026-11/2026-11-02-modern-qr-detection.md
+  s_0e16f78abaa677::t_80c00024853144 1,3-5,7,9,11,13-15,19
+docs/histories/2026-11/2026-11-02-ocr-accurate-retry.md
+  s_0e16f78abaa677::t_d5becce984382f 1,3-7,9,11,13,15-18,22-24
+docs/histories/2026-11/2026-11-06-query-row-height.md
+  s_0e16f78abaa677::t_3148ee8545a157 1,3-4,6,8,10,12-14,18
+docs/histories/2026-11/2026-11-06-screenshot-foreground-focus.md
+  s_0e16f78abaa677::t_46c4f706697e0f 1,3-4,6,8,10,12-14,18-19
+docs/histories/2026-11/2026-11-13-sequential-ocr-translation.md
+  s_0e16f78abaa677::t_108464f2989c48 1,3-8,10,12,14,16-19,23-25
+docs/histories/2026-11/2026-11-20-codex-mcp-isolation.md
+  s_0e16f78abaa677::t_7a544e49cf9c0d 1,3-5,7,9,11,13-15,19-20
+docs/histories/2026-11/2026-11-22-youdao-examples-collins.md
+  s_0e16f78abaa677::t_7e20b1a2e02dbb 1,3-5,7,9,11,13-15,19
+docs/histories/2026-11/2026-11-30-agent-xcodebuild.md
+  s_0e16f78abaa677::t_7ea8359ff49a4e 1,3-6,8,10,12,14-16,20-25
+docs/histories/2026-12/2026-12-01-improve-selection-popup-lifecycle.md
+  s_0e16f78abaa677::t_e079696279902d 1,3-7,9,11,13,15-17,21
+docs/histories/2026-12/2026-12-03-replace-mmcrash-with-ips-archiver.md
+  s_0e16f78abaa677::t_f96febd8cb5a4c 1,3-6,8,10,12,14-16,20
+docs/histories/2026-12/2026-12-04-mdict-review-fixes.md
+  s_0e16f78abaa677::t_ca6595c127eca9 6-7
+docs/histories/2026-12/2026-12-05-selection-window-result-growth.md
+  s_0e16f78abaa677::t_643aa67c4fd197 1,3-5,7,9,11,13,15-17,21-22
+docs/histories/2026-12/2026-12-07-apple-dictionary-ownership.md
+  s_0e16f78abaa677::t_635aa738ccb63e 1,3-5,7,9,11,13-14,18-19
+docs/histories/2026-12/2026-12-07-bilingual-release-notes.md
+  s_0e16f78abaa677::t_bbb3fc3960a8a2 1,3-5,7,9,11,13-15,19-21
+docs/histories/2026-12/2026-12-07-deepl-oneshot-429-fix.md
+  s_0e16f78abaa677::t_25fcb5c03b9e4a 1,3-6,8,10,12,14-17,21-22
+docs/histories/2026-12/2026-12-10-replace-cooltoast-with-swift-toast.md
+  s_0e16f78abaa677::t_5c576619013768 1,3-4,9,13-14,18-19
+docs/histories/2026-12/2026-12-10-retire-codex-managed-and-copilot-acp.md
+  s_0e16f78abaa677::t_06acd53c8e8f67 1,3-8,10,12,14,16-19,23-25
+docs/histories/2026-12/2026-12-10-settings-ui-redesign.md
+  s_0e16f78abaa677::t_64618b4c080fe3 1,3-6,8,10,12,14-17,21
+docs/histories/2026-12/2026-12-13-antigravity-keychain-debug.md
+  s_0e16f78abaa677::t_bb339f1f466a44 1,3-4,9,13-15,19-20
+docs/histories/2026-12/2026-12-14-restore-release-and-inbox-guards.md
+  s_0e16f78abaa677::t_832bd2f00a1811 1,3-4,9,13-16
+docs/histories/2026-12/2026-12-15-codex-translation-prewarm.md
+  s_0e16f78abaa677::t_4e0e7b5d44f6b4 1,3-4,9,13-15,19,29-30
+docs/histories/2026-12/2026-12-16-cli-session-lifetime.md
+  s_0e16f78abaa677::t_c4d7866578b9a3 4-6
+docs/histories/2026-12/2026-12-16-swift-migration.md
+  s_0e16f78abaa677::t_91d7a5f8c3a8b6 1,3-6,11,15-19,34,40
+docs/histories/2026-12/2026-12-17-release-draft-performance.md
+  s_0e16f78abaa677::t_02c688aef4f64a 1,3-5,10,14-17,21-23
+docs/histories/2026-12/2026-12-20-bot-review-threads.md
+  s_0e16f78abaa677::t_5086acc960dd15 1,3-5,10,14-16
+docs/histories/2026-12/2026-12-22-inbox-read-recovery.md
+  s_0e16f78abaa677::t_8dff148080533f 3
+docs/histories/2026-12/2026-12-22-interface-language.md
+  s_0e16f78abaa677::t_ff8bb3fb3719fd 3
+docs/histories/2026-12/2026-12-22-native-cli-support.md
+  s_0e16f78abaa677::t_3bdd6ac2da8ef5 22-24,30
+docs/histories/2026-12/2026-12-22-translation-language.md
+  s_0e16f78abaa677::t_845aaedffa5ca0 3
+docs/histories/2026-12/2026-12-22-website-integration.md
+  s_0e16f78abaa677::t_2a6bda479b88bc 4
+docs/histories/2026-12/2026-12-23-vision-model-ocr.md
+  s_0e16f78abaa677::t_84cd0d6e0a394c 3-4
+docs/histories/2026-12/2026-12-24-build-verification-guards.md
+  s_0e16f78abaa677::t_3ffdae65023bdd 1,3-5,10,14-16,20,22-30
+docs/histories/2026-12/2026-12-24-pr-invitations.md
+  s_0e16f78abaa677::t_d73198210ade0a 1,3-4,8,12-14
+docs/histories/2026-12/2026-12-24-stream-result-delivery.md
+  s_0e16f78abaa677::t_22562749fd3c67 3
+docs/histories/2026-12/2026-12-24-swift-source-organization.md
+  s_0e16f78abaa677::t_6ce34bc94e25f3 1,3-8,12,16-19,23-24
+docs/histories/2026-12/2026-12-25-maintainer-inbox-over-defense-refactor.md
+  s_0e16f78abaa677::t_228a854cd8c1e8 1-8,13,17-20,24-25
+docs/histories/2026-12/2026-12-25-maintainer-inbox-refactor.md
+  s_0e16f78abaa677::t_398ee2d6308f82 1,3-8,13,17-20,24-25
+docs/histories/2026-12/2026-12-25-merge-issue-closure.md
+  s_0e16f78abaa677::t_4da3d6a2ba6216 1,3-6,11,15-18,22-24
+docs/histories/README.md
+  s_0e16f78abaa677::t_79089cb7cb382a 8-11,21-24,32-34
+docs/histories/template.md
+  s_0e16f78abaa677::t_e00cd61ed09df6 8,13,17,21
+docs/user-docs/en/GUIDE.md
+  s_0e16f78abaa677::t_35553e13922818 115-116,119-120,123-125
+docs/user-docs/zh/GUIDE.md
+  s_0e16f78abaa677::t_e1fcb483bc9fcb 109,112-113,116-117
+website/src/docs-content/en/index.md
+  s_0e16f78abaa677::t_a4ac7e1982cfaa 87-89,92-93,96-98
+website/src/docs-content/zh/index.md
+  s_0e16f78abaa677::t_fc526ec7b861be 87-88,91-92,95-96
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "273244c134aa21df5101c608db86d4e32f72ae68",
+  "prompts": {},
+  "sessions": {
+    "s_0e16f78abaa677": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf9c-9950-7051-be77-a55141533ad0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "flyisland <island.chen@outlook.com>",
+      "custom_attributes": {
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":398,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,193094,38002,29260657,0],[1798520400,132606,29151,17937401,0],[1798524000,35767,10432,15734907,0],[1798531200,9622,2493,3050479,0],[1798534800,276867,786,261322,0]]}",
+        "tlab.token_usage.output_tokens": "95705",
+        "tlab.session_started_at": "2026-12-29T02:24:01Z",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":29,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"},{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"start_ms\":1798516127792,\"end_ms\":1798516872510,\"method\":\"native_interval\"},{\"source_key\":\"7055b3fbcb4d88d719301b57df56d2519db71ad80cb717573e712fa94483750d\",\"start_ms\":1798517091628,\"end_ms\":1798517217904,\"method\":\"native_interval\"},{\"source_key\":\"877dd6e8c5630883307270bee5b5b25f828a13a0498a96c1911266c4dfd97b2e\",\"start_ms\":1798517720804,\"end_ms\":1798518335723,\"method\":\"native_interval\"},{\"source_key\":\"48dc29762388ec3a7f865542dc49f3f4d0c4c968b51fd4169ac5412a7343d04f\",\"start_ms\":1798518373444,\"end_ms\":1798518454650,\"method\":\"native_interval\"},{\"source_key\":\"33f824bfdf4991906a2b62f5ca9652632066d88a211cd24272fcc6b774b04a0f\",\"start_ms\":1798518510763,\"end_ms\":1798519528614,\"method\":\"native_interval\"},{\"source_key\":\"054cd19c3a2852028646c34eb24098cafd34f4e3e06f6210aad38188a727bd68\",\"start_ms\":1798519528855,\"end_ms\":1798519532666,\"method\":\"native_interval\"},{\"source_key\":\"2bd842dc2147961cefd0e4d44cecacd632f252735eca11467e139480d3ce73ad\",\"start_ms\":1798522197138,\"end_ms\":1798523210888,\"method\":\"native_interval\"},{\"source_key\":\"b36496afb0e47b26c543b14038364b463dc6e4baaeed2888071339a10f1397cf\",\"start_ms\":1798523321269,\"end_ms\":1798523389920,\"method\":\"native_interval\"},{\"source_key\":\"975c86612b5a103900471482fc5dbc8670cd197e1c618fd75e31cefe72c1d45a\",\"start_ms\":1798523412042,\"end_ms\":1798524606471,\"method\":\"native_interval\"},{\"source_key\":\"33435f3cd95e341172ed754740d3eeccf10934c9b75c694860cee86c45e85657\",\"start_ms\":1798526274669,\"end_ms\":1798526338913,\"method\":\"native_interval\"},{\"source_key\":\"23fa604744744d0d985d99fa1056c2ce5b7955e60d8cd59cbbae12f2287baf65\",\"start_ms\":1798526393816,\"end_ms\":1798526475271,\"method\":\"native_interval\"},{\"source_key\":\"b76164a85a7740fe1a33bee06be4d5636e04693f8d0215c5f6387e276345594b\",\"start_ms\":1798526499535,\"end_ms\":1798526505402,\"method\":\"native_interval\"},{\"source_key\":\"261979eebe3f613f9e3ca0b204c04fa49c5a21f09a63f1004d55a0c6dbdda3ac\",\"start_ms\":1798531409531,\"end_ms\":1798531438664,\"method\":\"native_interval\"},{\"source_key\":\"6e5afac6d3a34a0dbc3110eaed4568bffcbaf73caa116f33dba01fd411fe499c\",\"start_ms\":1798531468290,\"end_ms\":1798531624375,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"508f2480ceaca9302aca56bb919d785805af8b00a8f2e456461c966b6f40b221\",\"reason\":\"missing_boundary\",\"start_ms\":1798537458381}]}",
+        "tlab.token_usage.input_tokens": "769532",
+        "tlab.token_usage.cache_read_tokens": "75312630"
+      }
+    }
+  }
+}
