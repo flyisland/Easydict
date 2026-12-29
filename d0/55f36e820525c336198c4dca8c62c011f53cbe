@@ -1,0 +1,120 @@
+.agents/skills/code-maintenance/SKILL.md
+  h_dc0184707b8add 8-10,14,16-18,22,24-29,34,38,41,44,48-53,57,59-60,64,66-68,72-73,77,79,81
+.agents/skills/git-commit/SKILL.md
+  h_dc0184707b8add 32,37-39,44,53,79
+.agents/skills/git-commit/references/commit-message.md
+  h_dc0184707b8add 9-10
+.agents/skills/git-commit/references/reporting.md
+  h_dc0184707b8add 15,17,19-21
+.agents/skills/git-commit/scripts/validate-commit-message.py
+  h_dc0184707b8add 18-21,45,129-137
+.agents/skills/git-commit/tests/test_validate_commit_message.py
+  h_dc0184707b8add 25-28,35-36
+.agents/skills/maintainer-inbox/SKILL.md
+  h_dc0184707b8add 31,65-70,79-81,87
+.agents/skills/maintainer-inbox/references/credits.md
+  h_dc0184707b8add 19,23
+.agents/skills/maintainer-inbox/references/outreach.md
+  h_dc0184707b8add 16-32
+.agents/skills/maintainer-inbox/references/patrol-and-ops.md
+  h_dc0184707b8add 43,46-56,59,61-65,69-91,93
+.agents/skills/maintainer-inbox/references/pr-workflow.md
+  h_dc0184707b8add 14-29,84-89
+.agents/skills/maintainer-inbox/scripts/contribution.py
+  h_dc0184707b8add 70-71,77-79,82
+.agents/skills/maintainer-inbox/scripts/coordination.py
+  h_dc0184707b8add 50-62,67-68
+.agents/skills/maintainer-inbox/scripts/inbox.py
+  h_dc0184707b8add 142,187-188,800-807,1008-1009,1202-1238,1244-1245,1247-1248,1263,1268,1581-1585,1764
+.agents/skills/maintainer-inbox/scripts/invitation_state.py
+  h_dc0184707b8add 79-85,107,125,136-137,178,181-182
+.agents/skills/maintainer-inbox/scripts/issue_pr.py
+  h_dc0184707b8add 1-458
+.agents/skills/maintainer-inbox/scripts/mail_evidence.py
+  h_dc0184707b8add 1-119
+.agents/skills/maintainer-inbox/scripts/merge_issues.py
+  h_dc0184707b8add 7,9,73,83-111,120-128,131-133,137,140-141,146-208,238-246,250-251,254-258,272-275
+.agents/skills/maintainer-inbox/scripts/outreach.py
+  h_dc0184707b8add 61-63,76,99
+.agents/skills/maintainer-inbox/scripts/webhook_listener.py
+  h_dc0184707b8add 18,41-42,158-159,170-172
+.agents/skills/maintainer-inbox/scripts/workflow.py
+  h_dc0184707b8add 20,25,243,258-262,279-280,357-359,371-372,695-706,718-804,822-825,1140-1142,1168,1192,1235-1236,1274-1277,1279-1282,1284-1285,1287,1323-1326,1328-1329
+.agents/skills/maintainer-inbox/tests/test_invitation_state.py
+  h_dc0184707b8add 64,80,97-98
+.agents/skills/maintainer-inbox/tests/test_issue_pr.py
+  h_dc0184707b8add 1-182
+.agents/skills/maintainer-inbox/tests/test_merge_issues.py
+  h_dc0184707b8add 15-35,67-124,148,150,155-160,177,188-189,209,215-232
+.agents/skills/maintainer-inbox/tests/test_webhook.py
+  h_dc0184707b8add 143-156
+.agents/skills/maintainer-inbox/tests/test_workflow.py
+  h_dc0184707b8add 546-654,807
+.agents/skills/review-pr/SKILL.md
+  h_dc0184707b8add 30-31,38-39,41,46-47
+.agents/skills/review-pr/references/evidence-workflow.md
+  h_dc0184707b8add 6,15-17,22,25-34,55-56,105
+.agents/skills/review-pr/references/local-preparation.md
+  h_dc0184707b8add 17,28-29,32,41
+.agents/skills/review-pr/references/reporting.md
+  h_dc0184707b8add 3,10,12,14-15,17-18,34-35
+.agents/skills/review-pr/references/thread-resolution.md
+  h_dc0184707b8add 3,24
+.agents/skills/review-pr/scripts/pr_review_api.py
+  h_dc0184707b8add 40,354-357,482-484,513,522,539,555,720
+.agents/skills/review-pr/scripts/prepare_pr.py
+  h_dc0184707b8add 32-35,93,96-98,105,116,118-123,139-141,147-148,307-309,377,379-380,382,490-498,512-514,551-552,558-559
+.agents/skills/review-pr/tests/test_pr_review_api.py
+  h_dc0184707b8add 27,158-182
+.agents/skills/review-pr/tests/test_prepare_pr.py
+  h_dc0184707b8add 60-61,80-109
+.agents/skills/review/SKILL.md
+  h_dc0184707b8add 21,31,40,42
+.agents/skills/review/references/commit-range-snapshot.md
+  h_dc0184707b8add 28-29
+.agents/skills/submit-pr/SKILL.md
+  h_dc0184707b8add 10,17-18
+.agents/skills/submit-pr/references/workflow.md
+  h_dc0184707b8add 22-26,30,37
+.agents/skills/submit-pr/scripts/submit_pr.py
+  h_dc0184707b8add 131,135-136,312-317,399-400,428-435,1306,1317-1333,2196
+.agents/skills/submit-pr/tests/test_submit_pr.py
+  h_dc0184707b8add 74-75,114-143
+.agents/skills/worktree-rebase-merge/references/reporting.md
+  h_dc0184707b8add 3,5-8
+.github/pull_request_template.md
+  h_dc0184707b8add 12-13,18-20,25,28,32-34
+CONTRIBUTING.md
+  h_dc0184707b8add 34-35
+Easydict.xcodeproj/project.pbxproj
+  h_dc0184707b8add 19,371,654,1007,1337,2441,3342,3528,4030,4043
+Easydict/Service/Providers/Apple/AppleOCREngine/AppleOCREngine+Vision.swift
+  h_dc0184707b8add 10-11,32,47-48,51-55,58-62,75-81,83-84,87-89,91-100,121-122,173-176,179,184,279,286-292,304-390
+EasydictTests/Feature/OCR/OCRImageTests.swift
+  h_dc0184707b8add 15,18,20,22-55,59-81
+EasydictTests/Feature/OCR/OCRQRCodeTests.swift
+  h_dc0184707b8add 42-47,63-70
+EasydictTests/Feature/OCR/VisionOCRFallbackTests.swift
+  h_dc0184707b8add 1-103
+EasydictTests/Resources/OCRImages/README.md
+  h_dc0184707b8add 3,11,13-16,18,20-23,25-36
+EasydictTests/Resources/OCRReferenceTexts.json
+  h_dc0184707b8add 1-14
+docs/agents/skills.md
+  h_dc0184707b8add 15-16,21
+docs/histories/2026-12/2026-12-29-vision-ocr-timeout.md
+  h_dc0184707b8add 1-40
+skills-lock.json
+  h_dc0184707b8add 6,9,13,16,20,23,27,30,34,37,41,44
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "d055f36e820525c336198c4dca8c62c011f53cbe",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  }
+}
