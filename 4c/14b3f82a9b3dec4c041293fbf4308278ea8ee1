@@ -16,13 +16,13 @@ Easydict/Service/Dictionary/MDict/MDictConfigurationView.swift
       },
       "human_author": "flyisland <island.chen@outlook.com>",
       "custom_attributes": {
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":65,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,48538,13590,10792471,0]]}",
         "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.cache_read_tokens": "19860335",
+        "tlab.token_usage.input_tokens": "170114",
+        "tlab.token_usage.output_tokens": "28431",
         "tlab.session_started_at": "2026-12-29T02:24:01Z",
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":64,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,48305,13527,10623372,0]]}",
-        "tlab.token_usage.output_tokens": "28368",
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":6,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"},{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"start_ms\":1798516127792,\"end_ms\":1798516872510,\"method\":\"native_interval\"},{\"source_key\":\"7055b3fbcb4d88d719301b57df56d2519db71ad80cb717573e712fa94483750d\",\"start_ms\":1798517091628,\"end_ms\":1798517217904,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"877dd6e8c5630883307270bee5b5b25f828a13a0498a96c1911266c4dfd97b2e\",\"reason\":\"missing_boundary\",\"start_ms\":1798517720804}]}",
-        "tlab.token_usage.input_tokens": "169881",
-        "tlab.token_usage.cache_read_tokens": "19691236"
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":6,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"},{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"start_ms\":1798516127792,\"end_ms\":1798516872510,\"method\":\"native_interval\"},{\"source_key\":\"7055b3fbcb4d88d719301b57df56d2519db71ad80cb717573e712fa94483750d\",\"start_ms\":1798517091628,\"end_ms\":1798517217904,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"877dd6e8c5630883307270bee5b5b25f828a13a0498a96c1911266c4dfd97b2e\",\"reason\":\"missing_boundary\",\"start_ms\":1798517720804}]}"
       }
     }
   },
