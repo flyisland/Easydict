@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "24953d4b94dc87eee1356eb01174d9523014faad",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  }
+}
