@@ -16,13 +16,13 @@ Easydict/Service/Dictionary/MDict/MDictConfigurationView.swift
       },
       "human_author": "flyisland <island.chen@outlook.com>",
       "custom_attributes": {
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":10,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,12608,2890,2410214,0]]}",
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":4,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"},{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"start_ms\":1798516127792,\"end_ms\":1798516872510,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"7055b3fbcb4d88d719301b57df56d2519db71ad80cb717573e712fa94483750d\",\"reason\":\"missing_boundary\",\"start_ms\":1798517091628}]}",
-        "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage.output_tokens": "17731",
         "tlab.session_started_at": "2026-12-29T02:24:01Z",
-        "tlab.token_usage.input_tokens": "134184",
-        "tlab.token_usage.cache_read_tokens": "11478078"
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.input_tokens": "134443",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":4,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"},{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"start_ms\":1798516127792,\"end_ms\":1798516872510,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"7055b3fbcb4d88d719301b57df56d2519db71ad80cb717573e712fa94483750d\",\"reason\":\"missing_boundary\",\"start_ms\":1798517091628}]}",
+        "tlab.token_usage.output_tokens": "17798",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":11,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,12867,2957,2544003,0]]}",
+        "tlab.token_usage.cache_read_tokens": "11611867"
       }
     }
   },
