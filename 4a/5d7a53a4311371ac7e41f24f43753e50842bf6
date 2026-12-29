@@ -7,7 +7,7 @@ Easydict/Swift/Service/Dictionary/MDict/MDictReader/MDictMetadataCache.swift
 Easydict/Swift/Service/Dictionary/MDict/MDictReader/MDictReader.swift
   h_dc0184707b8add 57-59,68-69,82-86,99-100,111-115,132-133,137-146
 EasydictTests/Service/MDictReaderTests.swift
-  h_dc0184707b8add 43-80,167-225,474-488,630-640,645
+  h_dc0184707b8add 34,43-80,67,167-225,176,178,195,474-488,630-640,635,637,645
 docs/exec-plans/completed/2026-12/2026-12-03-mdict-compact-stylesheet.md
   h_dc0184707b8add 1-115
 docs/histories/2026-12/2026-12-03-mdict-compact-stylesheet.md
