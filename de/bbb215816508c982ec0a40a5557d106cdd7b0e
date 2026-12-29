@@ -1,0 +1,47 @@
+Easydict/View/Query/Controls/QueryTitleBar.swift
+  s_b25e43a0f9ce1a::t_75d716b33dab26 53-58
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "debbb215816508c982ec0a40a5557d106cdd7b0e",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  },
+  "sessions": {
+    "s_b25e43a0f9ce1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279ae-3c46-7e32-820a-43a7c8fadaf1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "flyisland <island.chen@outlook.com>",
+      "custom_attributes": {
+        "tlab.token_usage.cache_read_tokens": "30100157",
+        "tlab.token_usage.output_tokens": "41876",
+        "tlab.token_usage.input_tokens": "695367",
+        "tlab.session_started_at": "2026-12-15T12:29:51Z",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":196,\"state\":\"available\",\"buckets\":[[1797336000,16928,645,80302,0],[1797386400,25675,1087,71134,0],[1797501600,30178,461,29330,0],[1797584400,69434,7774,2055159,0],[1797692400,87281,4124,1357577,0],[1797696000,14588,4369,2651851,0],[1798250400,168773,13235,10120962,0],[1798254000,282510,10181,13733842,0]]}",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":19,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "Easydict/View/Query/Controls/QueryTitleBar.swift",
+      "new_path": "Easydict/View/Query/Controls/QueryTitleBar.swift",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b25e43a0f9ce1a",
+            "lines": 6
+          }
+        ]
+      }
+    }
+  ]
+}
