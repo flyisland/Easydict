@@ -1,0 +1,51 @@
+Easydict/Service/Dictionary/MDict/MDictConfigurationView.swift
+  s_0e16f78abaa677::t_a8ae249740e811 25-35,107-108,114-135,163,167,179-181
+  s_0e16f78abaa677::t_596636f6b75414 95-100
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "4c14b3f82a9b3dec4c041293fbf4308278ea8ee1",
+  "prompts": {},
+  "sessions": {
+    "s_0e16f78abaa677": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bf9c-9950-7051-be77-a55141533ad0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "flyisland <island.chen@outlook.com>",
+      "custom_attributes": {
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":2,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"fa416236efd3cf2cecff0fc0381d94107b2e643e9f77ebda4eb5a1d9ea3b3a50\",\"start_ms\":1798511041054,\"end_ms\":1798511403575,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"4f80520e02f84065bf232ee227316748901cdfa7ef94d62ef137cd40a2333c61\",\"reason\":\"missing_boundary\",\"start_ms\":1798516127792}]}",
+        "tlab.token_usage.cache_read_tokens": "10305127",
+        "tlab.session_started_at": "2026-12-29T02:24:01Z",
+        "tlab.token_usage.input_tokens": "127048",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":1,\"state\":\"available\",\"buckets\":[[1798509600,43345,2774,712716,0],[1798513200,78231,12067,8355148,0],[1798516800,5472,1496,1237263,0]]}",
+        "tlab.token_usage.output_tokens": "16337"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "Easydict/Service/Dictionary/MDict/MDictConfigurationView.swift",
+      "new_path": "Easydict/Service/Dictionary/MDict/MDictConfigurationView.swift",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0e16f78abaa677",
+            "lines": 46
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0e16f78abaa677",
+            "lines": 6
+          }
+        ]
+      }
+    }
+  ]
+}
