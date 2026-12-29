@@ -7,7 +7,7 @@ docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md
   h_dc0184707b8add 1,15,67-88
 ---
 {
-  "schema_version": "authorship/3.1.0",
+  "schema_version": "authorship/3.0.0",
   "tlab_version": "1.1.4",
   "base_commit_sha": "a87f58f5ffe1e134679e0ec632c35e8c7fe379af",
   "prompts": {},
@@ -15,37 +15,5 @@ docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md
     "h_dc0184707b8add": {
       "author": "flyisland <island.chen@outlook.com>"
     }
-  },
-  "changes": [
-    {
-      "old_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
-      "new_path": "Easydict/Swift/Service/Dictionary/MDict/MDictDictionary.swift",
-      "additions": {
-        "human": 28
-      },
-      "deletions": {
-        "human": 2
-      }
-    },
-    {
-      "old_path": "EasydictTests/Service/MDictReaderTests.swift",
-      "new_path": "EasydictTests/Service/MDictReaderTests.swift",
-      "additions": {
-        "human": 298
-      },
-      "deletions": {
-        "human": 134
-      }
-    },
-    {
-      "old_path": "docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md",
-      "new_path": "docs/histories/2026-12/2026-12-05-mdict-review-fixes-round4.md",
-      "additions": {
-        "human": 24
-      },
-      "deletions": {
-        "human": 2
-      }
-    }
-  ]
+  }
 }
