@@ -1,0 +1,14 @@
+EasydictTests/Service/MDictReaderTests.swift
+  h_dc0184707b8add 31,35,96,104,108,217,218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "tlab_version": "1.1.0",
+  "base_commit_sha": "39d6f00cf16043d07b2dfa213fae3e61ff73ab8f",
+  "prompts": {},
+  "humans": {
+    "h_dc0184707b8add": {
+      "author": "flyisland <island.chen@outlook.com>"
+    }
+  }
+}
